@@ -5,7 +5,9 @@
     <template id="task_report" inherit_id="project_task_report.task_report_document">
         <xpath expr="//table" position="inside">
             <tr t-if="o.allocated_hours">
-                <th>Planned Hours</th>
+                <th>
+                    <strong class="m-2">Planned Hours</strong>
+                </th>
                 <td>
                     <span
                         t-out="o.allocated_hours"
@@ -14,7 +16,9 @@
                 </td>
             </tr>
             <tr t-if="o.effective_hours">
-                <th>Effective Hours</th>
+                <th>
+                    <strong class="m-2">Effective Hours</strong>
+                </th>
                 <td>
                     <span
                         t-out="o.effective_hours"
@@ -23,7 +27,9 @@
                 </td>
             </tr>
             <tr t-if="o.remaining_hours">
-                <th>Remaining Hours</th>
+                <th>
+                    <strong class="m-2">Remaining Hours</strong>
+                </th>
                 <td>
                     <span
                         t-out="o.remaining_hours"
@@ -34,10 +40,8 @@
         </xpath>
         <xpath expr="//t[@t-if='o.description']" position="after">
             <t t-if="o.timesheet_ids">
+                <h3 class="text-center">Timesheets</h3>
                 <table class="table table-bordered">
-                    <center>
-                        <h3>Timesheets</h3>
-                    </center>
                     <tr>
                         <th>Date</th>
                         <th>Employee</th>
