@@ -26,7 +26,9 @@
                                             t-out="msg.subject"
                                         />:
                                         </t>
-                                        <t t-if="msg.message_type == 'notification'">
+                                        <t
+                                            t-if="msg.message_type in ('notification', 'tracking')"
+                                        >
                                             <p
                                                 class="m-2 mb-0"
                                                 t-field="msg.subtype_id.name"
